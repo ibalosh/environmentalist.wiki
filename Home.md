@@ -1,1 +1,3 @@
-Welcome to the habitat wiki!
+Welcome to the environmentalist wiki!
+
+Tutorial coming soon.
