@@ -1,1 +1,1 @@
-[Environmentalist](https://github.com/ibalosh/environmentalist).
+[Environmentalist](https://github.com/ibalosh/environmentalist) - simple environment occupation management tool for Slack.
