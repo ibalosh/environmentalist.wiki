@@ -4,4 +4,4 @@
 
 ### Getting Started
 
-To check out how to set it up and how it works, check out the getting started page.
+To check out how to set the library up and see how it works, check out the [getting started page](https://github.com/ibalosh/environmentalist.js/wiki/Getting-started).
