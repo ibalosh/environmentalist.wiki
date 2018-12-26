@@ -36,3 +36,5 @@ You can try out environmentalist.js by running for example following command:
 ``` shell
 curl -X POST localhost:8889/slack/status -H "Content-Type: application/json"
 ```
+
+This should return environments status on your machine.
