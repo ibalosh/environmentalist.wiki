@@ -80,4 +80,4 @@ Write the following for the status command.
 
 Once you created Slack commands, all you need to do is install the app in Slack. You should see install App section in sidebar. When you install the app, you will receive the **OAuth Access Token** which will look something like `xoxp-11111111-22222222-33333333-999999999999` which you can use within the Javascript code example above, in slackAuthHeader variable.
 
-You should be ready to use the app now.
+You should be ready to use the app now. Check out guides how to get [status of environments](https://github.com/ibalosh/environmentalist.js/wiki/Environment-status), or how to [take](https://github.com/ibalosh/environmentalist.js/wiki/Take-environment) or [free](https://github.com/ibalosh/environmentalist.js/wiki/Free-environment) one.
