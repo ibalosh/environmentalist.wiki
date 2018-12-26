@@ -28,7 +28,7 @@ const slackAuthHeader = 'Bearer xoxp-11111111-22222222-33333333-999999999999';
 let config = new environmentalist.Configuration(environments, serverPort, slackAuthHeader);
 environmentalist.App.init(config);
 ```
-Slack auth header in code can be retrieved from Slack app you will build, which you can check out later withing getting started article.
+Variable `slackAuthHeader` in code can be retrieved from Slack app you will build. You can check out later in this article how to do that.
 
 Now you can run the code example by executing `node test.js` command. You should see a welcome message.
 You can try out environmentalist.js by running for example following command:
