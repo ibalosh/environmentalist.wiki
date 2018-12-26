@@ -1,6 +1,6 @@
 ## About Environmentalist.js Library
 
-**Environmentalist.js** is a simple library that can allow you to simply manage which environments your team is using are free and which one are occupied.
+**Environmentalist.js** is a simple library that can allow you to simply manage which environments your team is using are free and which one are occupied through Slack.
 
 ### Getting Started
 
