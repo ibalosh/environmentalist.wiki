@@ -50,7 +50,26 @@ Once you created an app, click on Slash commands and create a new command. You w
 
 ### Take environment command
 
+Write the following for the take command.
+
 * **Command:** /environment-take
 * **Request URL:** https://environmentalist.com/slack/take
 * **Short Description:** choose environment to take
 * **Usage Hint** [environment name] [force]
+
+### Free environment command
+
+Write the following for the free command.
+
+* **Command:** /environment-free
+* **Request URL:** https://environmentalist.com/slack/free
+* **Short Description:** choose environment to free up
+* **Usage Hint** [environment name] 
+
+### Environment status command
+
+Write the following for the status command.
+
+* **Command:** /environment-status
+* **Request URL:** https://environmentalist.com/slack/status
+* **Short Description:** list of free and taken environments 
