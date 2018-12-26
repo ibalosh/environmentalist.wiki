@@ -5,5 +5,5 @@ To get status of all existing environments based on setup from [getting started 
 Check out a video example below on how command will work. 
 
 <br/>
-<img src="https://github.com/ibalosh/environmentalist.js/blob/master/assets/take.gif"/>
+<img src="https://github.com/ibalosh/environmentalist.js/blob/master/assets/status.gif"/>
 
