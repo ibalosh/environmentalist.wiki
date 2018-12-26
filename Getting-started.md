@@ -44,7 +44,7 @@ The server is now up and running, but you would need to also provide public http
 
 **https://environmentalist.com**
 
-## Create a Slack app to use for environmentalist.js
+## Create a Slack app to use with environmentalist.js app
 
 To use the app with Slack, you would need to go to your Slack account, and create a new app at [build app url](https://api.slack.com/apps).
 
