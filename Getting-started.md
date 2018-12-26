@@ -40,7 +40,7 @@ This should return environments status on your machine. Let's setup Slack to use
 
 ## Provide public access to environmentalist.js
 
-The server is now up and running, but you would need to also provide public https access to it, so Slack can use it. In the examples below, we will use following public app URL: **https://environmentalist.com**
+The server is now up and running, but you would need to also provide public https access for it, so Slack can use it. In the examples below, we will use following public app URL: **https://environmentalist.com**
 
 ## Create a Slack app to use for environmentalist.js
 
