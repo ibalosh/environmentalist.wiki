@@ -12,7 +12,7 @@ Installing the library is easy. All you need to to is run following in your JS p
 
 `npm install environmentalist.js`
 
-Once library is installed, this example in ES6 javascript code shows how to run the app.
+Once library is installed, example below written in ES6 Javascript shows how to run the app.
 
 ## Run environmentalist.js
 
