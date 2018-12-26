@@ -1,1 +1,25 @@
-Coming soon
+Environmentalist.js is an app you need to setup manually to use it with Slack.
+That means you would need to do the following steps:
+
+1. Install environmentalist.js Javascript library
+2. Run it, and provide public https access to it so it can be used with Slack
+3. Create a Slack app within your Slack account and setup Slash commands to use environmentalist.js commands
+
+## Install environmentalist.js Javascript library
+
+Installing the library is easy. All you need to to is run following in your JS project folder:
+
+`npm install environmentalist.js`
+
+Once library is installed, this example in ES6 javascript code shows how to run the app.
+
+``` javascript
+let environmentalist = require("environmentalist.js");
+
+const environments = [ "production", "staging1", "staging2", "staging3"];
+const serverPort = 8889;
+const slackAuthHeader = 'Bearer xoxp-11111111-22222222-33333333-999999999999';
+
+let config = new environmentalist.Configuration(environments, serverPort, slackAuthHeader);
+environmentalist.App.init(config);
+```
