@@ -6,7 +6,7 @@ That means you would need to do the following steps:
 3. Provide public https access to environmentalist.js server so Slack can access it
 4. Create a Slack app within your Slack account and setup Slash commands to use environmentalist.js commands
 
-## Install environmentalist.js 
+## Install the app
 
 Installing the library is easy. All you need to to is run following in your JS project folder:
 
@@ -14,7 +14,7 @@ Installing the library is easy. All you need to to is run following in your JS p
 
 Once library is installed, example below written in ES6 Javascript shows how to run the app.
 
-## Run environmentalist.js
+## Run the app
 
 Add following code example to test.js file.
 
