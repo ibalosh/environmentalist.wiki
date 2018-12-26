@@ -43,3 +43,14 @@ This should return environments status on your machine. Let's setup Slack to use
 The server is now up and running, but you would need to also provide public https access to it, so Slack can use it. In the examples below, we will use following public app URL: **https://environmentalist.com**
 
 ## Create a Slack app to use for environmentalist.js
+
+To use the app with Slack, you would need to go to your Slack account, and create a new app at [build app url](https://api.slack.com/apps).
+
+Once you created an app, click on Slash commands and create a new command. You will need to create 3 of them.
+
+### Take environment command
+
+**Command:** /environment-take
+**Request URL:** https://environmentalist.com/slack/take
+**Short Description:** choose environment to take
+**Usage Hint** [environment name] [force]
