@@ -50,8 +50,7 @@ Once you created an app, click on Slash commands and create a new command. You w
 
 ### Take environment command
 
-**Command:** /environment-take
-
-**Request URL:** https://environmentalist.com/slack/take
-**Short Description:** choose environment to take
-**Usage Hint** [environment name] [force]
+* **Command:** /environment-take
+* **Request URL:** https://environmentalist.com/slack/take
+* **Short Description:** choose environment to take
+* **Usage Hint** [environment name] [force]
